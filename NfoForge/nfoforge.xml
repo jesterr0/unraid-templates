@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>nfoforge</Name>
+  <Repository>ghcr.io/jesterr0/nfoforge:latest</Repository>
+  <Registry>https://github.com/jesterr0/NfoForge/pkgs/container/nfoforge</Registry>
+  <Network>bridge</Network>
+  <ExtraNetworks/>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/jesterr0/NfoForge</Support>
+  <Project>https://github.com/jesterr0/NfoForge</Project>
+  <ReadMe>https://jesterr0.github.io/NfoForge/view/web-ui/web-ui.html</ReadMe>
+  <Overview>NfoForge WebUI</Overview>
+  <Category>Tools: Network:Web</Category>
+  <WebUI>http://[IP]:[PORT:8766]</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/jesterr0/NfoForge/refs/heads/main/assets/images/hammer_merged.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <Memory/>
+  <DateInstalled>1798224908</DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI" Target="8766" Default="8766" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8766</Config>
+  <Config Name="Path: /data" Target="" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/encoding_share/</Config>
+  <Config Name="Path: /config" Target="/config" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/nfoforge/config</Config>
+  <TailscaleStateDir/>
+</Container>
