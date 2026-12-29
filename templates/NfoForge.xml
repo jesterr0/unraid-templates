@@ -1,3 +1,4 @@
+<?xml version="1.0"?>
 <Container version="2">
   <Name>nfoforge</Name>
   <Repository>ghcr.io/jesterr0/nfoforge:latest</Repository>
@@ -8,12 +9,16 @@
   <Support>https://forums.unraid.net/topic/201730-jesterr0s-community-application-apps</Support>
   <Project>https://github.com/jesterr0/NfoForge</Project>
   <ReadMe>https://jesterr0.github.io/NfoForge/view/web-ui/web-ui.html</ReadMe>
-  <Overview>NfoForge WebUI</Overview>
+  <Overview>NfoForge is a media upload assistant featuring a WebUI and command-line interface for preparing releases, generating NFOs, screenshots, torrents, and uploading to trackers.</Overview>
   <Category>Tools: Network:Web</Category>
   <WebUI>http://[IP]:[PORT:8766]</WebUI>
   <TemplateURL/>
   <Icon>https://raw.githubusercontent.com/jesterr0/NfoForge/refs/heads/main/assets/images/hammer_merged.png</Icon>
-  <Config Name="WebUI" Target="8766" Default="8766" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8766</Config>
-  <Config Name="Path: /data" Target="" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/encoding_share/</Config>
-  <Config Name="Path: /config" Target="/config" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/nfoforge/config</Config>
+  <Config Name="WebUI" Target="8766" Default="8766" Mode="tcp" Description="Port used to access the NfoForge WebUI." Type="Port" Display="always" Required="true" Mask="false">8766</Config>
+  <Config Name="Path: /data" Target="/data" Default="" Mode="rw" Description="Directory containing media files accessible to NfoForge." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/encoding_share/</Config>
+  <Config Name="Path: /config" Target="/config" Default="/mnt/user/appdata/nfoforge/config" Mode="rw" Description="Persistent storage for profiles, settings, credentials, plugins, jobs, and logs." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/nfoforge/config</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID used to run NfoForge. Defaults to nobody on Unraid." Type="Variable" Display="advanced" Required="true" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID used to run NfoForge. Defaults to users on Unraid." Type="Variable" Display="advanced" Required="true" Mask="false">100</Config>
+  <Config Name="UMASK" Target="UMASK" Default="022" Mode="" Description="File creation permission mask." Type="Variable" Display="advanced" Required="true" Mask="false">022</Config>
+  <Config Name="Allowed Host" Target="NFOFORGE_ALLOW_HOST" Default="" Mode="" Description="Additional hostname permitted when accessing NfoForge through a custom hostname or reverse proxy. Leave empty for normal IP-based access." Type="Variable" Display="advanced" Required="false" Mask="false"></Config>
 </Container>
